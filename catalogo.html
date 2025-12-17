@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo | Dakar Bikes</title>
+
+  <link rel="stylesheet" href="catalogo.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="back" href="index.html"><i class="fas fa-arrow-left"></i> Volver</a>
+  <h1>Catálogo</h1>
+
+  <a class="wa" href="https://wa.me/5491140867564" target="_blank" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i> Consultar
+  </a>
+</header>
+
+<section class="filters">
+  <input id="q" type="text" placeholder="Buscar (marca, modelo, rodado, tipo...)" />
+  <select id="rodado">
+    <option value="">Rodado (todos)</option>
+    <option value="12">12</option>
+    <option value="14">14</option>
+    <option value="16">16</option>
+    <option value="20">20</option>
+    <option value="26">26</option>
+    <option value="27.5">27.5</option>
+    <option value="28">28</option>
+    <option value="29">29</option>
+  </select>
+
+  <select id="tipo">
+    <option value="">Tipo (todos)</option>
+    <option value="MTB">MTB</option>
+    <option value="Ruta">Ruta</option>
+    <option value="Urbana">Urbana</option>
+    <option value="BMX">BMX</option>
+    <option value="Eléctrica">Eléctrica</option>
+    <option value="Kids">Kids</option>
+  </select>
+</section>
+
+<main class="grid" id="grid"></main>
+
+<!-- MODAL DETALLE -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal-card">
+    <button class="close" id="close" aria-label="Cerrar">✕</button>
+
+    <div class="modal-media" id="modalMedia"></div>
+
+    <div class="modal-info">
+      <h2 id="mTitle"></h2>
+      <p class="meta" id="mMeta"></p>
+      <p id="mDesc"></p>
+
+      <div class="cta">
+        <a id="mWa" class="btn" target="_blank">
+          <i class="fab fa-whatsapp"></i> Consultar por WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="catalogo.js"></script>
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dakar Bikes</title>
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- ICONOS (para bici/taller + location/clock) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    <i class="fas fa-bicycle"></i>
+    <i class="fas fa-screwdriver-wrench"></i>
+    Service, reparación y ventas de bicicletas - Envíos y atención por WhatsApp
+  </div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-left">
+      <img src="img/logo.jpg" alt="Dakar Bikes" class="logo">
+    </div>
+
+    <div class="header-center">
+      <span class="brand-text">DAKAR BIKES</span>
+    </div>
+
+    <div class="header-right social-icons">
+      <a href="https://www.instagram.com/dakarbikes_/" target="_blank" aria-label="Instagram">
+        <img src="img/logoi.jpg" alt="Instagram">
+      </a>
+
+      <a href="https://www.google.com/maps/search/dakar+bikes" target="_blank" aria-label="Google Maps">
+        <img src="img/logomaps.png" alt="Google Maps">
+      </a>
+
+      <a href="https://www.youtube.com/@Dakarbikesoficial" target="_blank" aria-label="YouTube">
+        <img src="img/logoytb.png" alt="YouTube">
+      </a>
+
+      <a href="https://wa.me/5491140867564" target="_blank" aria-label="WhatsApp">
+        <img src="img/logowpp.jpg" alt="WhatsApp">
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <div class="hero-sub">
+        <div class="hero-icons">
+          <i class="fas fa-bicycle"></i>
+          <i class="fas fa-screwdriver-wrench"></i>
+        </div>
+        <p>Bicicletas a tu gusto y al detalle</p>
+      </div>
+
+      <p class="hero-desc">
+        Más de 30 años de trayectoria · Patrimonio de Pompeya
+      </p>
+
+      <a class="hero-btn" href="catalogo.html">Ver catálogo</a>
+    </div>
+  </section>
+
+  <section class="reviews">
+    <div class="stars">★★★★★</div>
+  <h2>Lo que dicen nuestros clientes</h2>
+  <p class="reviews-sub">Reseñas reales de Google Maps</p>
+
+  <div class="reviews-grid">
+    <img src="img/review1.png" alt="Reseña Google Maps">
+    <img src="img/review2.png" alt="Reseña Google Maps">
+    <img src="img/review3.png" alt="Reseña Google Maps">
+    <img src="img/review4.png" alt="Reseña Google Maps">
+    <img src="img/review5.png" alt="Reseña Google Maps">
+    <img src="img/review6.png" alt="Reseña Google Maps">
+    <img src="img/review7.png" alt="Reseña Google Maps">
+    <img src="img/review8.png" alt="Reseña Google Maps">
+
+  </div>
+</section>
+
+
+  <!-- MEDIA + INFO (EN LA MISMA FILA, QUEDA PRO) -->
+  <section class="media-wrap">
+    <div class="media">
+      <div class="media-item">
+        <img src="img/entrada.png" alt="Entrada Dakar Bikes">
+      </div>
+
+      <div class="media-item">
+        <video autoplay muted loop playsinline>
+          <source src="video/videodakar.mp4" type="video/mp4">
+          Tu navegador no soporta video.
+        </video>
+      </div>
+    </div>
+
+    <!-- INFO A LA DERECHA (NO ABAJO) -->
+    <aside class="info-card">
+      <h3>
+        <i class="fas fa-location-dot"></i>
+        Dónde estamos
+      </h3>
+      <p>
+        Av. Chiclana 4042<br>
+        C1437JMO · CABA
+      </p>
+
+      <a href="https://www.google.com/maps/search/dakar+bikes" target="_blank" class="map-link">
+        Ver en Google Maps
+      </a>
+
+      <div class="info-divider"></div>
+
+      <h3 class="mt">
+        <i class="fas fa-clock"></i>
+        Horarios
+      </h3>
+
+      <p><strong>Lunes a Viernes</strong><br>10:00 a 13:30 · 15:00 a 18:30</p>
+      <p><strong>Sábado</strong><br>10:00 a 14:00</p>
+      <p><strong>Domingo</strong><br>Cerrado</p>
+    </aside>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2025 Dakar Bikes</p>
+  </footer>
+
+  <!-- WHATSAPP FLOTANTE -->
+  <a href="https://wa.me/5491140867564" class="whatsapp-float" target="_blank" aria-label="WhatsApp flotante">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- SLIDER HERO -->
+  <script>
+    const hero = document.getElementById("hero");
+
+    const images = [
+      "img/bici1.jpeg",
+      "img/bici2.jpeg",
+      "img/bici3.jpeg",
+      "img/bici4.jpeg"
+    ];
+
+    let idx = 0;
+
+    function setHeroBg() {
+      hero.style.backgroundImage =
+        `linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.65)), url('${images[idx]}')`;
+      idx = (idx + 1) % images.length;
+    }
+
+    setHeroBg();
+    setInterval(setHeroBg, 4000);
+  </script>
+
+</body>
+</html>
